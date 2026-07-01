@@ -11,7 +11,7 @@
 [![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.1.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.1.0-alpha.1)
 [![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt)
 
-![Dashboard Alpha 1](assets/dashboard-alpha-1.png)
+![Финансовая панель МНЕНРАБИЗНЕС 0.1 Alpha 1](assets/dashboard-alpha-1-current.png)
 
 ## Что Это
 
