@@ -11,9 +11,17 @@
 [![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.2.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.2.0-alpha.1)
 [![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt)
 
-> Screenshot ниже показывает общий вид финансовой панели из ранней Alpha. Alpha 2 добавляет кабинеты Ozon, банковскую выписку и выбор периода; свежий публичный screenshot будет обновлён отдельно после проверки обезличенных данных.
+![Обновлённая финансовая панель МНЕНРАБИЗНЕС 0.2 Alpha 2](assets/dashboard-alpha-2-current.png)
 
-![Финансовая панель МНЕНРАБИЗНЕС](assets/dashboard-alpha-1-current.png)
+## Скриншоты Alpha 2
+
+| Обновлённый Dashboard | Кабинеты Ozon |
+| --- | --- |
+| ![Обновлённый Dashboard Alpha 2](assets/dashboard-alpha-2-current.png) | ![Кабинеты Ozon](assets/dashboard-alpha-2-cabinets.png) |
+
+| Выбор периода просмотра | Банковские поступления |
+| --- | --- |
+| ![Календарь и выбор сегмента отчёта](assets/dashboard-alpha-2-period-picker.png) | ![Поступило на счёт и сверка с начислениями](assets/dashboard-alpha-2-bank-receipts.png) |
 
 ## Что Это
 
@@ -26,7 +34,7 @@
 - показатель фактически поступивших денег по банку;
 - ручное сопоставление банковских поступлений с периодом;
 - выбор периода просмотра: весь отчёт, последние 7/14/21/28 дней и произвольный диапазон;
-- новая главная денежная карточка;
+- новая главная денежная карточка с предварительной прибылью и банковской сверкой;
 - понятное разделение начислений Ozon, банковских поступлений и прибыли;
 - интерактивное обучение;
 - подсказки по нужным документам;

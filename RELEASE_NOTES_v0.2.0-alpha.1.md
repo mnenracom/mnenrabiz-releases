@@ -8,6 +8,32 @@
 [![Portable](https://img.shields.io/badge/Portable-Без_установки-2F855A?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe)
 [![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt)
 
+## Интерфейс Alpha 2
+
+### Обновлённый Dashboard
+
+![Обновлённая финансовая панель МНЕНРАБИЗНЕС 0.2 Alpha 2](https://raw.githubusercontent.com/mnenracom/mnenrabiz-releases/main/assets/dashboard-alpha-2-current.png)
+
+Главный экран теперь показывает выбранный кабинет, период просмотра, предварительную прибыль, начисления Ozon и фактически поступившие деньги по банковской выписке. Начисления, банк и прибыль разделены явно, чтобы не смешивать разные денежные смыслы.
+
+### Кабинеты Ozon
+
+![Кабинеты Ozon](https://raw.githubusercontent.com/mnenracom/mnenrabiz-releases/main/assets/dashboard-alpha-2-cabinets.png)
+
+Кабинеты помогают вести несколько магазинов Ozon отдельно: документы и сохранённые периоды не смешиваются между кабинетами, текущий кабинет виден в верхней панели.
+
+### Выбор периода просмотра
+
+![Календарь и выбор сегмента отчёта](https://raw.githubusercontent.com/mnenracom/mnenrabiz-releases/main/assets/dashboard-alpha-2-period-picker.png)
+
+Можно смотреть весь отчёт, последние 7/14/21/28 дней внутри отчёта или выбрать произвольный диапазон календарём. Dashboard, графики и таблицы пересчитываются по выбранному сегменту периода.
+
+### Банковские поступления
+
+![Поступило на счёт и сверка с начислениями](https://raw.githubusercontent.com/mnenracom/mnenrabiz-releases/main/assets/dashboard-alpha-2-bank-receipts.png)
+
+Банковская карточка показывает реальные входящие платежи по выписке и сверку с начислениями Ozon. Эти поступления не считаются прибылью: из них ещё не вычтены себестоимость, налоги и внешние расходы.
+
 ## Что Нового
 
 ### Кабинеты Ozon
@@ -34,7 +60,7 @@
 
 - предварительная прибыль одной понятной суммой;
 - диапазон и разброс как пояснение;
-- отдельная сверка с банковским поступлением;
+- отдельная сверка с банковским поступлением и разницей между начислениями и банком;
 - честное разделение начислений, поступлений и прибыли.
 
 ### Обучение И Подсказки
