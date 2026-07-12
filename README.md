@@ -2,28 +2,44 @@
 
 Локальная Windows-программа для анализа финансовых отчётов Ozon из Excel.
 
-> Текущая версия: **0.1.0 Alpha 1**
+> Текущая версия: **0.2.0 Alpha 2**
 > Статус: **публичное тестирование**
 > Платформа: **Windows 10/11, 64-bit**
 
-[![Скачать Setup](https://img.shields.io/badge/Скачать_Setup-Рекомендуется-0B5FFF?style=for-the-badge&logo=windows)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/MnenraBiz-0.1.0-alpha.1-win-x64-setup.exe)
-[![Portable](https://img.shields.io/badge/Portable-Без_установки-2F855A?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/MnenraBiz-0.1.0-alpha.1-win-x64-portable.exe)
-[![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.1.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.1.0-alpha.1)
-[![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt)
+[![Скачать Setup](https://img.shields.io/badge/Скачать_Setup-Рекомендуется-0B5FFF?style=for-the-badge&logo=windows)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe)
+[![Portable](https://img.shields.io/badge/Portable-Без_установки-2F855A?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe)
+[![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.2.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.2.0-alpha.1)
+[![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt)
 
-![Финансовая панель МНЕНРАБИЗНЕС 0.1 Alpha 1](assets/dashboard-alpha-1-current.png)
+> Screenshot ниже показывает общий вид финансовой панели из ранней Alpha. Alpha 2 добавляет кабинеты Ozon, банковскую выписку и выбор периода; свежий публичный screenshot будет обновлён отдельно после проверки обезличенных данных.
+
+![Финансовая панель МНЕНРАБИЗНЕС](assets/dashboard-alpha-1-current.png)
 
 ## Что Это
 
-МНЕНРАБИЗНЕС помогает разбирать отчёты Ozon и видеть финансовый результат периода: продажи, возвраты, начисления, удержания, расходы, себестоимость, прибыль, динамику по дням, товары и Excel-экспорт.
+МНЕНРАБИЗНЕС помогает разбирать отчёты Ozon и видеть финансовый результат периода: продажи, возвраты, начисления, удержания, расходы, себестоимость, прибыль, динамику по дням, товары, банковские поступления и Excel-экспорт.
 
-## Что Умеет Alpha 1
+## Новое В Alpha 2
+
+- кабинеты Ozon: создание, выбор, переименование и раздельные сохранённые периоды;
+- банковская выписка XLSX/CSV;
+- показатель фактически поступивших денег по банку;
+- ручное сопоставление банковских поступлений с периодом;
+- выбор периода просмотра: весь отчёт, последние 7/14/21/28 дней и произвольный диапазон;
+- новая главная денежная карточка;
+- понятное разделение начислений Ozon, банковских поступлений и прибыли;
+- интерактивное обучение;
+- подсказки по нужным документам;
+- улучшенная единая зона загрузки отчётов, себестоимости и банка.
+
+## Что Умеет Alpha 2
 
 - импорт отчёта реализации Ozon;
 - импорт отчёта начислений Ozon;
 - импорт базы себестоимости;
+- импорт банковской выписки;
 - финансовый Dashboard;
-- аналитика по дням;
+- аналитика по дням и выбранному диапазону;
 - ТОП и антирейтинг товаров;
 - факторы финансового результата;
 - контроль отсутствующей себестоимости;
@@ -38,18 +54,21 @@
 1. Скачайте **Setup**.
 2. Установите приложение.
 3. Откройте раздел Ozon.
-4. Загрузите отчёт реализации, отчёт начислений и базу себестоимости.
-5. Проверьте Dashboard.
-6. Дополните себестоимость и статусы возвратов при необходимости.
-7. Экспортируйте отчёт в Excel.
+4. Создайте или выберите кабинет Ozon.
+5. Загрузите отчёт реализации, отчёт начислений и базу себестоимости.
+6. При необходимости загрузите банковскую выписку XLSX/CSV и сопоставьте поступления с периодом.
+7. Проверьте Dashboard, главную денежную карточку и выбранный диапазон периода.
+8. Дополните себестоимость и статусы возвратов при необходимости.
+9. Экспортируйте отчёт в Excel.
 
 ## Что Скачать
 
 | Вариант | Для кого |
 | --- | --- |
-| [Setup](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/MnenraBiz-0.1.0-alpha.1-win-x64-setup.exe) | Рекомендуется большинству пользователей |
-| [Portable](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/MnenraBiz-0.1.0-alpha.1-win-x64-portable.exe) | Запуск без установки |
-| [SHA256SUMS.txt](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt) | Проверка целостности файлов |
+| [Setup](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe) | Рекомендуется большинству пользователей |
+| [Portable](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe) | Запуск без установки |
+| [SHA256SUMS.txt](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt) | Проверка целостности файлов |
+| [Страница релиза](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.2.0-alpha.1) | Release notes и файлы Alpha 2 |
 
 ## Системные Требования
 
@@ -61,34 +80,36 @@
 - Excel обрабатываются локально;
 - исходные Excel не изменяются;
 - данные не отправляются на сервер;
-- сохранённые периоды находятся на компьютере пользователя.
+- сохранённые периоды и банковские сопоставления находятся на компьютере пользователя.
 
-## Важные Ограничения Alpha 1
+## Важные Ограничения Alpha 2
 
+- версия предназначена для тестирования и может содержать ошибки;
+- установочные файлы Alpha 2 не подписаны цифровой подписью, поэтому Windows SmartScreen может показать предупреждение;
 - Wildberries ещё не реализован;
-- фактическое банковское перечисление не определяется без отдельного источника;
-- доступный к выплате баланс не определяется без API или актуального отчёта;
-- точная прибыль требует полной себестоимости;
-- точная прибыль требует финальных статусов возвратов;
+- банковские поступления не являются прибылью;
+- банк не меняет расчёт прибыли;
+- начисления Ozon не равны автоматически выплате на счёт;
+- фактическое поступление зависит от банковской выписки и ручного сопоставления;
+- доступный к выплате баланс не определяется без API или отдельного источника;
+- точная прибыль требует полной себестоимости и финальных статусов возвратов;
 - налоги не рассчитываются;
-- внешние расходы бизнеса не учитываются автоматически;
-- установочные файлы Alpha 1 не подписаны цифровой подписью, поэтому Windows SmartScreen может показать предупреждение;
-- версия предназначена для тестирования и может содержать ошибки.
+- внешние расходы бизнеса не учитываются автоматически.
 
 ## Проверка Загрузки
 
 Скачайте `SHA256SUMS.txt` со страницы релиза и сравните SHA-256 скачанного файла:
 
 ```powershell
-Get-FileHash .\MnenraBiz-0.1.0-alpha.1-win-x64-setup.exe -Algorithm SHA256
-Get-FileHash .\MnenraBiz-0.1.0-alpha.1-win-x64-portable.exe -Algorithm SHA256
+Get-FileHash .\MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe -Algorithm SHA256
 ```
 
-Для Alpha 1 опубликованы значения:
+Для Alpha 2 опубликованы значения:
 
 ```text
-c57266903f701d33dab85066af617014ee53c198829c3213dc94b2f3e5fcec47  MnenraBiz-0.1.0-alpha.1-win-x64-setup.exe
-526ebd70b05aff53d606e07492f3f6963ededfaca0bcca67b82650601ec2a29f  MnenraBiz-0.1.0-alpha.1-win-x64-portable.exe
+3f05b9a8e4a7f190675dbcff44951733cdd8d333e9848a3b1fa769b0dee16c5b  MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe
+6d31e75462046a2a9fcca5e0b52f35c6c50e5134da909fb008b7b8bb035023e9  MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe
 ```
 
 ## Обратная Связь
