@@ -1,123 +1,115 @@
 # МНЕНРАБИЗНЕС
 
-Локальная Windows-программа для анализа финансовых отчётов Ozon из Excel.
+Локальная Windows-программа для анализа финансовых отчётов Ozon и Wildberries, себестоимости и финансового результата.
 
-> Текущая версия: **0.2.0 Alpha 2**
+> Текущая версия: **0.3.0 Alpha 3**
 > Статус: **публичное тестирование**
 > Платформа: **Windows 10/11, 64-bit**
 
-[![Скачать Setup](https://img.shields.io/badge/Скачать_Setup-Рекомендуется-0B5FFF?style=for-the-badge&logo=windows)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe)
-[![Portable](https://img.shields.io/badge/Portable-Без_установки-2F855A?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe)
-[![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.2.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.2.0-alpha.1)
-[![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt)
+[![Скачать Setup](https://img.shields.io/badge/Скачать_Setup-Рекомендуется-0B5FFF?style=for-the-badge&logo=windows)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/MNENRABIZ-Setup-0.3.0-alpha.1.exe)
+[![Portable](https://img.shields.io/badge/Portable-Без_установки-2F855A?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/MNENRABIZ-Portable-0.3.0-alpha.1.exe)
+[![Страница релиза](https://img.shields.io/badge/Страница_релиза-v0.3.0--alpha.1-4A5568?style=for-the-badge&logo=github)](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.3.0-alpha.1)
+[![SHA-256](https://img.shields.io/badge/SHA--256-Проверить-805AD5?style=for-the-badge)](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/SHA256SUMS.txt)
 
-![Обновлённая финансовая панель МНЕНРАБИЗНЕС 0.2 Alpha 2](assets/dashboard-alpha-2-current.png)
+![Общий Dashboard МНЕНРАБИЗНЕС 0.3 Alpha 3](assets/alpha-3-combined-dashboard.png)
 
-## Скриншоты Alpha 2
+## Скриншоты Alpha 3
 
-| Обновлённый Dashboard | Кабинеты Ozon |
+| Ozon | Wildberries |
 | --- | --- |
-| ![Обновлённый Dashboard Alpha 2](assets/dashboard-alpha-2-current.png) | ![Кабинеты Ozon](assets/dashboard-alpha-2-cabinets.png) |
+| ![Финансовый Dashboard Ozon](assets/alpha-3-ozon-dashboard.png) | ![Финансовый Dashboard Wildberries](assets/alpha-3-wildberries-dashboard.png) |
 
-| Выбор периода просмотра | Банковские поступления |
+| Контроль себестоимости | Пояснение расчёта |
 | --- | --- |
-| ![Календарь и выбор сегмента отчёта](assets/dashboard-alpha-2-period-picker.png) | ![Поступило на счёт и сверка с начислениями](assets/dashboard-alpha-2-bank-receipts.png) |
+| ![Контроль отсутствующей себестоимости](assets/alpha-3-cost-control.png) | ![Пояснение финансового расчёта](assets/alpha-3-calculation.png) |
+
+![Настройка PDF по итогам периода](assets/alpha-3-pdf-preview.png)
 
 ## Что Это
 
-МНЕНРАБИЗНЕС помогает разбирать отчёты Ozon и видеть финансовый результат периода: продажи, возвраты, начисления, удержания, расходы, себестоимость, прибыль, динамику по дням, товары, банковские поступления и Excel-экспорт.
+МНЕНРАБИЗНЕС помогает продавцам Ozon и Wildberries разбирать финансовые отчёты, учитывать себестоимость и видеть продажи, возвраты, расходы, расчётный финансовый результат, предварительную прибыль и банковские поступления. Банк показывается отдельно от прибыли и не меняет её расчёт.
 
-## Новое В Alpha 2
+## Новое В Alpha 3
 
-- кабинеты Ozon: создание, выбор, переименование и раздельные сохранённые периоды;
-- банковская выписка XLSX/CSV;
-- показатель фактически поступивших денег по банку;
-- ручное сопоставление банковских поступлений с периодом;
-- выбор периода просмотра: весь отчёт, последние 7/14/21/28 дней и произвольный диапазон;
-- новая главная денежная карточка с предварительной прибылью и банковской сверкой;
-- понятное разделение начислений Ozon, банковских поступлений и прибыли;
-- интерактивное обучение;
-- подсказки по нужным документам;
-- улучшенная единая зона загрузки отчётов, себестоимости и банка.
+- Wildberries: кабинеты, недельные финансовые отчёты, ZIP/XLSX import, выплаты, расходы, продажи, возвраты и предварительная прибыль;
+- Combined Dashboard Ozon + Wildberries с единым периодом, вкладом площадок и календарным сравнением;
+- встроенный Cost Catalog с редактированием, Excel import/export и контролем товаров без себестоимости;
+- PDF по итогам периода для Ozon, Wildberries и общего раздела;
+- безопасное Demo только для чтения, которое можно открыть без собственных файлов;
+- обновлённое обучение первого запуска и восстановление последнего рабочего раздела.
 
-## Что Умеет Alpha 2
+## Что Умеет Alpha 3
 
-- импорт отчёта реализации Ozon;
-- импорт отчёта начислений Ozon;
-- импорт базы себестоимости;
-- импорт банковской выписки;
-- финансовый Dashboard;
-- аналитика по дням и выбранному диапазону;
-- ТОП и антирейтинг товаров;
-- факторы финансового результата;
-- контроль отсутствующей себестоимости;
-- реестр возвратов;
-- расшифровка показателей до операций и строк Excel;
-- просмотр операций и строк исходных отчётов;
-- сохранение периодов на компьютере пользователя;
-- экспорт итогового отчёта в Excel.
+- импортировать финансовые отчёты Ozon;
+- импортировать недельные отчёты Wildberries из XLSX, ZIP или папки выгрузок;
+- учитывать продажи, возвраты, начисления, расходы и себестоимость;
+- сравнивать Ozon и Wildberries за единый период;
+- отдельно сверять банковские поступления;
+- показывать предварительные суммы, диапазоны и ограничения исходных данных;
+- объяснять состав финансовых показателей;
+- экспортировать локальные XLSX и PDF.
 
 ## Как Начать
 
 1. Скачайте **Setup**.
 2. Установите приложение.
-3. Откройте раздел Ozon.
-4. Создайте или выберите кабинет Ozon.
-5. Загрузите отчёт реализации, отчёт начислений и базу себестоимости.
-6. При необходимости загрузите банковскую выписку XLSX/CSV и сопоставьте поступления с периодом.
-7. Проверьте Dashboard, главную денежную карточку и выбранный диапазон периода.
-8. Дополните себестоимость и статусы возвратов при необходимости.
-9. Экспортируйте отчёт в Excel.
+3. При первом запуске пройдите или пропустите обучение.
+4. Для знакомства можно сразу открыть Demo.
+5. Для своих данных выберите Ozon или Wildberries.
+6. Импортируйте поддерживаемые отчёты.
+7. Заполните себестоимость.
+8. При необходимости добавьте банковскую выписку.
+9. Проверьте Dashboard и пояснения расчётов.
+10. Сформируйте PDF по итогам периода.
 
 ## Что Скачать
 
 | Вариант | Для кого |
 | --- | --- |
-| [Setup](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe) | Рекомендуется большинству пользователей |
-| [Portable](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe) | Запуск без установки |
-| [SHA256SUMS.txt](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.2.0-alpha.1/SHA256SUMS.txt) | Проверка целостности файлов |
-| [Страница релиза](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.2.0-alpha.1) | Release notes и файлы Alpha 2 |
+| [Setup](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/MNENRABIZ-Setup-0.3.0-alpha.1.exe) | Рекомендуется большинству пользователей |
+| [Portable](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/MNENRABIZ-Portable-0.3.0-alpha.1.exe) | Запуск без установки |
+| [SHA256SUMS.txt](https://github.com/mnenracom/mnenrabiz-releases/releases/download/v0.3.0-alpha.1/SHA256SUMS.txt) | Проверка целостности файлов |
+| [Страница релиза](https://github.com/mnenracom/mnenrabiz-releases/releases/tag/v0.3.0-alpha.1) | Release notes и файлы Alpha 3 |
 
 ## Системные Требования
 
-- Windows 10 или Windows 11;
-- 64-bit.
+- Windows 10 version 1809 или новее либо Windows 11;
+- 64-bit processor.
 
 ## Конфиденциальность
 
-- Excel обрабатываются локально;
-- исходные Excel не изменяются;
-- данные не отправляются на сервер;
-- сохранённые периоды и банковские сопоставления находятся на компьютере пользователя.
+- отчёты и расчёты обрабатываются локально;
+- исходные файлы не изменяются;
+- приложение не отправляет пользовательские финансовые файлы разработчику;
+- рабочие наборы, настройки и банковские сопоставления сохраняются на компьютере пользователя.
 
-## Важные Ограничения Alpha 2
+## Важные Ограничения Alpha 3
 
-- версия предназначена для тестирования и может содержать ошибки;
-- установочные файлы Alpha 2 не подписаны цифровой подписью, поэтому Windows SmartScreen может показать предупреждение;
-- Wildberries ещё не реализован;
-- банковские поступления не являются прибылью;
-- банк не меняет расчёт прибыли;
-- начисления Ozon не равны автоматически выплате на счёт;
-- фактическое поступление зависит от банковской выписки и ручного сопоставления;
-- доступный к выплате баланс не определяется без API или отдельного источника;
-- точная прибыль требует полной себестоимости и финальных статусов возвратов;
+- Alpha предназначена для тестирования и может содержать ошибки;
+- Setup и Portable не подписаны коммерческой цифровой подписью, поэтому Windows SmartScreen может показать предупреждение о неизвестном издателе;
+- банковское поступление не является прибылью и не меняет её расчёт;
+- товары без себестоимости не считаются товарами с нулевой себестоимостью;
+- прибыль может быть предварительной или показываться диапазоном при неполных данных;
+- расходы Wildberries на границах календарного периода могут быть оценочными;
 - налоги не рассчитываются;
-- внешние расходы бизнеса не учитываются автоматически.
+- приложение не является бухгалтерской системой или налоговой декларацией.
+
+Не отключайте Windows Defender или SmartScreen. Перед запуском сверяйте SHA-256 скачанных файлов.
 
 ## Проверка Загрузки
 
-Скачайте `SHA256SUMS.txt` со страницы релиза и сравните SHA-256 скачанного файла:
+Скачайте `SHA256SUMS.txt` со страницы релиза и сравните SHA-256:
 
 ```powershell
-Get-FileHash .\MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe -Algorithm SHA256
-Get-FileHash .\MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe -Algorithm SHA256
+Get-FileHash .\MNENRABIZ-Setup-0.3.0-alpha.1.exe -Algorithm SHA256
+Get-FileHash .\MNENRABIZ-Portable-0.3.0-alpha.1.exe -Algorithm SHA256
 ```
 
-Для Alpha 2 опубликованы значения:
+Для Alpha 3 опубликованы значения:
 
 ```text
-3f05b9a8e4a7f190675dbcff44951733cdd8d333e9848a3b1fa769b0dee16c5b  MnenraBiz-0.2.0-alpha.1-win-x64-setup.exe
-6d31e75462046a2a9fcca5e0b52f35c6c50e5134da909fb008b7b8bb035023e9  MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe
+afe5b6bef3773c2dae77663469312f19feefdd4a0230e6795b614d0c2e426792  MNENRABIZ-Setup-0.3.0-alpha.1.exe
+971fbd4238f2839cda3d9a4ed9630530da31090f9e0aeffb208eca84497423c4  MNENRABIZ-Portable-0.3.0-alpha.1.exe
 ```
 
 ## Обратная Связь
@@ -126,4 +118,4 @@ Get-FileHash .\MnenraBiz-0.2.0-alpha.1-win-x64-portable.exe -Algorithm SHA256
 
 ## О Репозитории
 
-Этот публичный репозиторий содержит страницу программы, публичные release notes и ссылки на загрузку. Исходный код приложения здесь не публикуется.
+Этот публичный репозиторий содержит страницу программы, публичные release notes и ссылки на загрузку. Исходный код приложения здесь не публикуется. История Alpha 1 и Alpha 2 сохранена в предыдущих GitHub Releases.
